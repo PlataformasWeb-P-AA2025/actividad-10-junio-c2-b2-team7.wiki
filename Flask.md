@@ -48,6 +48,6 @@ Plantilla HTML (ubicada en la carpeta templates/hello.html)
 
 
 # Evidencia:
-![imagen](https://github.com/user-attachments/assets/11568ae3-1395-412e-87f2-c0bae523f3ed)
+![](https://github.com/PlataformasWeb-P-AA2025/actividad-10-junio-c2-b2-team7/blob/main/evidencia.png)
 
 
